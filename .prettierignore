@@ -1,0 +1,11 @@
+node_modules
+dist
+target
+coverage
+package-lock.json
+*.lock
+*.png
+*.jpg
+*.jpeg
+*.mp4
+*.mov

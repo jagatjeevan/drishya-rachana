@@ -1,0 +1,16 @@
+[package]
+name = "drishya-rachana"
+version = "0.1.0"
+description = "Local-first photo and video story editor"
+authors = ["Drishya Rachana contributors"]
+edition = "2021"
+
+[lib]
+name = "drishya_rachana_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }

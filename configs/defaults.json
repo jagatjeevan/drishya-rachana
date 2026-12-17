@@ -1,0 +1,14 @@
+{
+  "projectSchemaVersion": 1,
+  "video": {
+    "targetDurationSeconds": {
+      "minimum": 30,
+      "maximum": 45
+    },
+    "defaultAspectRatio": "9:16",
+    "defaultContainer": "mp4"
+  },
+  "analysis": {
+    "speechTranscriptionEnabledByDefault": false
+  }
+}
